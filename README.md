@@ -25,9 +25,10 @@ For the baseline run in the demo, I’d keep **checkpoint 500**. Its validation 
 
 ### Open source contributions
 
-I fixed how Pillow handles incomplete PNG color profiles and how GPT Researcher renders Markdown tables split across streamed updates.
+I updated GPT Researcher’s Beautiful Soup scraper to stop reading a response once it exceeds 10 MiB. My earlier fixes cover incomplete PNG color profiles in Pillow and Markdown tables in GPT Researcher’s streamed reports.
 
 <p>
-  <a href="https://github.com/python-pillow/Pillow/pull/10646"><img src="./assets/contribution-pillow.svg" width="380" alt="Pillow merged pull request 10646. Handle incomplete PNG color profiles consistently."></a>
-  <a href="https://github.com/assafelovic/gpt-researcher/pull/2325"><img src="./assets/contribution-gpt-researcher.svg" width="380" alt="GPT Researcher merged pull request 2325. Keep Markdown tables intact in streamed reports."></a>
+  <a href="https://github.com/assafelovic/gpt-researcher/pull/2376"><img src="./assets/contribution-gpt-researcher-scraper.svg" width="275" alt="GPT Researcher merged pull request 2376. Enforce a 10 MiB limit while reading web responses."></a>
+  <a href="https://github.com/python-pillow/Pillow/pull/10646"><img src="./assets/contribution-pillow.svg" width="275" alt="Pillow merged pull request 10646. Handle incomplete PNG color profiles consistently."></a>
+  <a href="https://github.com/assafelovic/gpt-researcher/pull/2325"><img src="./assets/contribution-gpt-researcher.svg" width="275" alt="GPT Researcher merged pull request 2325. Keep Markdown tables intact in streamed reports."></a>
 </p>
