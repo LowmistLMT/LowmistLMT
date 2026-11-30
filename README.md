@@ -25,10 +25,13 @@ For the baseline run in the demo, I’d keep **checkpoint 500**. Its validation 
 
 ### Open source contributions
 
-I updated GPT Researcher’s Beautiful Soup scraper to stop reading a response once it exceeds 10 MiB. My earlier fixes cover incomplete PNG color profiles in Pillow and Markdown tables in GPT Researcher’s streamed reports.
+I fixed a case in Hypothesis where a failing test example stopped shrinking too soon. Two integers can now move together toward a nonzero target while keeping the same gap.
+
+My other patches cover streamed Markdown tables and a 10 MiB scraper response limit in GPT Researcher, plus error handling for incomplete PNG color profiles in Pillow.
 
 <p>
-  <a href="https://github.com/assafelovic/gpt-researcher/pull/2376"><img src="./assets/contribution-gpt-researcher-scraper.svg" width="275" alt="GPT Researcher merged pull request 2376. Enforce a 10 MiB limit while reading web responses."></a>
-  <a href="https://github.com/python-pillow/Pillow/pull/10646"><img src="./assets/contribution-pillow.svg" width="275" alt="Pillow merged pull request 10646. Handle incomplete PNG color profiles consistently."></a>
-  <a href="https://github.com/assafelovic/gpt-researcher/pull/2325"><img src="./assets/contribution-gpt-researcher.svg" width="275" alt="GPT Researcher merged pull request 2325. Keep Markdown tables intact in streamed reports."></a>
+  <a href="https://github.com/HypothesisWorks/hypothesis/pull/4986"><img src="./assets/contribution-hypothesis.svg" width="400" alt="Hypothesis merged pull request 4986. Shrink integer pairs toward a nonzero target while preserving their difference."></a>
+  <a href="https://github.com/assafelovic/gpt-researcher/pull/2376"><img src="./assets/contribution-gpt-researcher-scraper.svg" width="400" alt="GPT Researcher merged pull request 2376. Enforce a 10 MiB limit while reading web responses."></a>
+  <a href="https://github.com/python-pillow/Pillow/pull/10646"><img src="./assets/contribution-pillow.svg" width="400" alt="Pillow merged pull request 10646. Handle incomplete PNG color profiles consistently."></a>
+  <a href="https://github.com/assafelovic/gpt-researcher/pull/2325"><img src="./assets/contribution-gpt-researcher.svg" width="400" alt="GPT Researcher merged pull request 2325. Keep Markdown tables intact in streamed reports."></a>
 </p>
