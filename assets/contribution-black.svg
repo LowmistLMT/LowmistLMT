@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="148" viewBox="0 0 400 148" role="img" aria-labelledby="title desc">
+  <title id="title">Black — Preserving t-string escapes</title>
+  <desc id="desc">Merged contribution #5756. Two braces frame a quoted backslash-x-FF escape inside a Python t-string interpolation.</desc>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".75"><stop stop-color="#202126"/><stop offset="1" stop-color="#292c33"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2=".85"><stop stop-color="#a29b92"/><stop offset=".54" stop-color="#4e535d"/><stop offset="1" stop-color="#a29b92"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#8e908c" stop-opacity=".30"/><stop offset="1" stop-color="#8e908c" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x=".75" y=".75" width="398.5" height="146.5" rx="11"/></clipPath>
+    <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse"><path d="M3 3h1m8 6h.7" stroke="#c0c6bb" stroke-width=".7" opacity=".16"/></pattern>
+    <linearGradient id="type" x2=".15" y2="1"><stop stop-color="#4f5256"/><stop offset="1" stop-color="#383b42"/></linearGradient>
+    <linearGradient id="metal" x2=".72" y2="1"><stop stop-color="#b0afa7"/><stop offset=".45" stop-color="#817e7d"/><stop offset="1" stop-color="#5b5b62"/></linearGradient>
+    <path id="brace" d="M0 0c-8 0-11 4-11 12v8c0 6-3 9-8 10 5 1 8 4 8 10v8c0 8 3 12 11 12" fill="none" stroke="#d5d2c7" stroke-width="3.7" stroke-linecap="round"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="400" height="148" fill="url(#field)"/>
+    <rect width="400" height="148" fill="url(#grain)"/>
+    <ellipse cx="333" cy="73" rx="103" ry="93" fill="url(#halo)"/>
+    <!-- Raised type preserves the literal escape spelling inside the braces. -->
+    <g transform="translate(261 42) rotate(-4 49 33)">
+      <use xlink:href="#brace" x="0" y="0"/>
+      <use xlink:href="#brace" transform="translate(94 0) scale(-1 1)"/>
+      <path d="M2 14h85l7 6v34H9l-7-6z" fill="#26282d" stroke="#777674" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M2 14h85v34H2z" fill="url(#type)" stroke="url(#metal)" stroke-width="1.3"/>
+      <path d="M2 48h85l7 6H9z" fill="#494b50"/>
+      <path d="M87 15v33l7 6" fill="none" stroke="#797977"/>
+      <path d="M8 19h25m38 24h10" stroke="#a8a69b" opacity=".46" stroke-width=".85"/>
+      <text x="44.5" y="38.4" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#f4dfb7">'&#92;xFF'</text>
+    </g>
+    <text x="19" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="33" letter-spacing="-1" fill="#fff0d9">Black</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <text x="20" y="88" font-size="16.5" fill="#e1dfd8">Preserving t-string escapes</text>
+      <text x="42" y="122" font-size="15" font-weight="500" fill="#ded4bc">Merged #5756</text>
+    </g>
+    <g fill="#202126" stroke="#ded4bc" stroke-width="1.6" transform="translate(20 107)" stroke-linecap="round">
+      <path d="M3 3v13M3 7c0 3 2 5 5 6l4 1"/><circle cx="3" cy="3" r="2"/><circle cx="3" cy="16" r="2"/><circle cx="13" cy="14" r="2"/>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="398.5" height="146.5" rx="11" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+</svg>
