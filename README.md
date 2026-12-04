@@ -25,11 +25,12 @@ For the baseline run in the demo, I’d keep **checkpoint 500**. Its validation 
 
 ### Open source contributions
 
-Python template strings keep the source text of each interpolation. I fixed Black so formatting preserves the spelling of escapes like `\xFF` inside those expressions.
+I added `permutation_table` to LanceDB’s Python `StreamingDataset`. Distributed training jobs can now save the row order once and reuse it on every rank. Data-loading workers reopen the saved plan by reference, so each worker can start without copying the whole plan.
 
-In Hypothesis, I fixed how pairs of integers shrink toward a nonzero target. My other patches cover incomplete PNG color profiles in Pillow, plus streamed Markdown tables and a 10 MiB scraper response limit in GPT Researcher.
+My other contributions include preserving t-string escapes in Black, shrinking integer pairs in Hypothesis, and handling incomplete PNG color profiles in Pillow. In GPT Researcher, I fixed streamed Markdown tables and added a 10 MiB limit to scraper responses.
 
 <p>
+  <a href="https://github.com/lancedb/lancedb/pull/5426"><img src="./assets/contribution-lancedb.svg" width="400" alt="LanceDB merged pull request 5426. Reuse a saved row order across distributed training processes."></a>
   <a href="https://github.com/psf/black/pull/5756"><img src="./assets/contribution-black.svg" width="400" alt="Black merged pull request 5756. Preserve Unicode escape spellings inside Python t-string interpolation expressions."></a>
   <a href="https://github.com/HypothesisWorks/hypothesis/pull/4986"><img src="./assets/contribution-hypothesis.svg" width="400" alt="Hypothesis merged pull request 4986. Shrink integer pairs toward a nonzero target while preserving their difference."></a>
   <a href="https://github.com/assafelovic/gpt-researcher/pull/2376"><img src="./assets/contribution-gpt-researcher-scraper.svg" width="400" alt="GPT Researcher merged pull request 2376. Enforce a 10 MiB limit while reading web responses."></a>
