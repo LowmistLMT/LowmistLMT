@@ -31,14 +31,41 @@ In LanceDB, I added per-worker and per-rank data-loading timings to help locate 
 
 My other contributions include preserving t-string escapes in Black, shrinking integer pairs in Hypothesis, and handling incomplete PNG color profiles in Pillow. In GPT Researcher, I fixed streamed Markdown tables and added a 10 MiB limit to scraper responses.
 
-<p>
-  <a href="https://github.com/HKUDS/LightRAG/pull/4899"><img src="./assets/contribution-lightrag.svg" width="400" alt="LightRAG merged pull request 4899. Use an async Python REST client or a JSON command-line tool to upload documents and query a running server."></a>
-  <a href="https://github.com/lancedb/lancedb/pull/5455"><img src="./assets/contribution-lancedb-latency.svg" width="400" alt="LanceDB merged pull request 5455. Compare batch wait times across training ranks and inspect data-loading latency by worker."></a>
-  <a href="https://github.com/lancedb/lancedb/pull/5451"><img src="./assets/contribution-lancedb-checkpoints.svg" width="400" alt="LanceDB merged pull request 5451. Validate the source table and read order before restoring a data-loading checkpoint."></a>
-  <a href="https://github.com/lancedb/lancedb/pull/5426"><img src="./assets/contribution-lancedb.svg" width="400" alt="LanceDB merged pull request 5426. Reuse a saved row order across distributed training processes."></a>
-  <a href="https://github.com/psf/black/pull/5756"><img src="./assets/contribution-black.svg" width="400" alt="Black merged pull request 5756. Preserve Unicode escape spellings inside Python t-string interpolation expressions."></a>
-  <a href="https://github.com/HypothesisWorks/hypothesis/pull/4986"><img src="./assets/contribution-hypothesis.svg" width="400" alt="Hypothesis merged pull request 4986. Shrink integer pairs toward a nonzero target while preserving their difference."></a>
-  <a href="https://github.com/assafelovic/gpt-researcher/pull/2376"><img src="./assets/contribution-gpt-researcher-scraper.svg" width="400" alt="GPT Researcher merged pull request 2376. Enforce a 10 MiB limit while reading web responses."></a>
-  <a href="https://github.com/python-pillow/Pillow/pull/10646"><img src="./assets/contribution-pillow.svg" width="400" alt="Pillow merged pull request 10646. Handle incomplete PNG color profiles consistently."></a>
-  <a href="https://github.com/assafelovic/gpt-researcher/pull/2325"><img src="./assets/contribution-gpt-researcher.svg" width="400" alt="GPT Researcher merged pull request 2325. Keep Markdown tables intact in streamed reports."></a>
+<p align="center">
+  <a href="https://github.com/HKUDS/LightRAG/pull/4899"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-lightrag.svg" width="400">
+    <img src="./assets/contribution-lightrag.svg" width="32.5%" alt="LightRAG merged pull request 4899. Use an async Python REST client or a JSON command-line tool to upload documents and query a running server.">
+  </picture></a>
+  <a href="https://github.com/lancedb/lancedb/pull/5455"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-lancedb-latency.svg" width="400">
+    <img src="./assets/contribution-lancedb-latency.svg" width="32.5%" alt="LanceDB merged pull request 5455. Compare batch wait times across training ranks and inspect data-loading latency by worker.">
+  </picture></a>
+  <a href="https://github.com/lancedb/lancedb/pull/5451"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-lancedb-checkpoints.svg" width="400">
+    <img src="./assets/contribution-lancedb-checkpoints.svg" width="32.5%" alt="LanceDB merged pull request 5451. Validate the source table and read order before restoring a data-loading checkpoint.">
+  </picture></a>
+  <a href="https://github.com/lancedb/lancedb/pull/5426"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-lancedb.svg" width="400">
+    <img src="./assets/contribution-lancedb.svg" width="32.5%" alt="LanceDB merged pull request 5426. Reuse a saved row order across distributed training processes.">
+  </picture></a>
+  <a href="https://github.com/psf/black/pull/5756"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-black.svg" width="400">
+    <img src="./assets/contribution-black.svg" width="32.5%" alt="Black merged pull request 5756. Preserve Unicode escape spellings inside Python t-string interpolation expressions.">
+  </picture></a>
+  <a href="https://github.com/HypothesisWorks/hypothesis/pull/4986"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-hypothesis.svg" width="400">
+    <img src="./assets/contribution-hypothesis.svg" width="32.5%" alt="Hypothesis merged pull request 4986. Shrink integer pairs toward a nonzero target while preserving their difference.">
+  </picture></a>
+  <a href="https://github.com/assafelovic/gpt-researcher/pull/2376"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-gpt-researcher-scraper.svg" width="400">
+    <img src="./assets/contribution-gpt-researcher-scraper.svg" width="32.5%" alt="GPT Researcher merged pull request 2376. Enforce a 10 MiB limit while reading web responses.">
+  </picture></a>
+  <a href="https://github.com/python-pillow/Pillow/pull/10646"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-pillow.svg" width="400">
+    <img src="./assets/contribution-pillow.svg" width="32.5%" alt="Pillow merged pull request 10646. Handle incomplete PNG color profiles consistently.">
+  </picture></a>
+  <a href="https://github.com/assafelovic/gpt-researcher/pull/2325"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-gpt-researcher.svg" width="400">
+    <img src="./assets/contribution-gpt-researcher.svg" width="32.5%" alt="GPT Researcher merged pull request 2325. Keep Markdown tables intact in streamed reports.">
+  </picture></a>
 </p>
