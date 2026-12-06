@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="148" viewBox="0 0 400 148" role="img" aria-labelledby="title desc">
+  <title id="title">LanceDB — Data-loading latency</title>
+  <desc id="desc">Merged contribution #5455. Three illustrative timing traces compare the wait for data to become ready.</desc>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".75"><stop stop-color="#272134"/><stop offset="1" stop-color="#392e48"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2=".85"><stop stop-color="#aba0be"/><stop offset=".54" stop-color="#4e535d"/><stop offset="1" stop-color="#aba0be"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#a087b5" stop-opacity=".30"/><stop offset="1" stop-color="#a087b5" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x=".75" y=".75" width="398.5" height="146.5" rx="11"/></clipPath>
+    <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse"><path d="M3 3h1m8 6h.7" stroke="#c0c6bb" stroke-width=".7" opacity=".16"/></pattern>
+    <linearGradient id="trace" gradientUnits="userSpaceOnUse" x1="22" x2="128"><stop stop-color="#a9a2c8"/><stop offset=".6" stop-color="#dcc2e8"/><stop offset="1" stop-color="#edcede"/></linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="400" height="148" fill="url(#field)"/>
+    <rect width="400" height="148" fill="url(#grain)"/>
+    <ellipse cx="333" cy="73" rx="103" ry="93" fill="url(#halo)"/>
+    <!-- A common start and three endpoints illustrate data-ready waits. -->
+    <g transform="translate(248 36)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#9589aa" opacity=".58">
+        <path d="M24 18h103M24 40h103M24 62h103" stroke-dasharray="2 5"/>
+        <path d="M24 6v67"/>
+      </g>
+      <g stroke="url(#trace)" stroke-width="2.6">
+        <path d="M24 18h61M24 40h98M24 62h41"/>
+      </g>
+      <g fill="#66566e" stroke="#ddc9e9" stroke-width="1.6">
+        <circle cx="85" cy="18" r="4.8"/><circle cx="122" cy="40" r="4.8"/><circle cx="65" cy="62" r="4.8"/>
+      </g>
+      <path d="M24 14v8m0 14v8m0 14v8" stroke="#c2b6d3" stroke-width="2.2"/>
+      <g transform="translate(3 41)" stroke="#d4bddc">
+        <circle r="12.5" fill="#393141" stroke-width="1.5"/>
+        <path d="M0-12.5v-3.5m-3-1h6m5 5 2-2M0-7v7l4 2" stroke-width="1.6"/>
+        <circle r="1.6" fill="#e9d5eb" stroke="none"/>
+      </g>
+    </g>
+    <text x="19" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="33" letter-spacing="-1" fill="#fff0d9">LanceDB</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <text x="20" y="88" font-size="16.5" fill="#e1dfd8">Data-loading latency</text>
+      <text x="42" y="122" font-size="15" font-weight="500" fill="#e5c9ef">Merged #5455</text>
+    </g>
+    <g fill="#272134" stroke="#e5c9ef" stroke-width="1.6" transform="translate(20 107)" stroke-linecap="round">
+      <path d="M3 3v13M3 7c0 3 2 5 5 6l4 1"/><circle cx="3" cy="3" r="2"/><circle cx="3" cy="16" r="2"/><circle cx="13" cy="14" r="2"/>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="398.5" height="146.5" rx="11" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+</svg>
