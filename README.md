@@ -25,13 +25,14 @@ For the baseline run in the demo, I’d keep **checkpoint 500**. Its validation 
 
 ### Open source contributions
 
-Which training process waits longest for its next batch? I added latency metrics to LanceDB’s Python data loader so users can skip warmup batches, compare p95 and p99 wait times across ranks, and inspect fetch, transform, and queue timings for individual workers.
+I added an async Python client and a `lightrag` command-line tool for a running LightRAG server. A script can upload a document, wait for processing to finish, and query the knowledge graph, with JSON output at each step.
 
-My earlier LanceDB patches let training processes reuse a saved row order and check that a data-loading checkpoint matches the source table and read settings before resuming.
+In LanceDB, I added per-worker and per-rank data-loading timings to help locate slow batches. My earlier patches let distributed training processes reuse a saved row order and check that a checkpoint matches the source table and read settings before resuming.
 
 My other contributions include preserving t-string escapes in Black, shrinking integer pairs in Hypothesis, and handling incomplete PNG color profiles in Pillow. In GPT Researcher, I fixed streamed Markdown tables and added a 10 MiB limit to scraper responses.
 
 <p>
+  <a href="https://github.com/HKUDS/LightRAG/pull/4899"><img src="./assets/contribution-lightrag.svg" width="400" alt="LightRAG merged pull request 4899. Use an async Python REST client or a JSON command-line tool to upload documents and query a running server."></a>
   <a href="https://github.com/lancedb/lancedb/pull/5455"><img src="./assets/contribution-lancedb-latency.svg" width="400" alt="LanceDB merged pull request 5455. Compare batch wait times across training ranks and inspect data-loading latency by worker."></a>
   <a href="https://github.com/lancedb/lancedb/pull/5451"><img src="./assets/contribution-lancedb-checkpoints.svg" width="400" alt="LanceDB merged pull request 5451. Validate the source table and read order before restoring a data-loading checkpoint."></a>
   <a href="https://github.com/lancedb/lancedb/pull/5426"><img src="./assets/contribution-lancedb.svg" width="400" alt="LanceDB merged pull request 5426. Reuse a saved row order across distributed training processes."></a>
