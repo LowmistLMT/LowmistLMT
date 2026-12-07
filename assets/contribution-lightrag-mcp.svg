@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="148" viewBox="0 0 400 148" role="img" aria-labelledby="title desc">
+  <title id="title">LightRAG — Local MCP adapter</title>
+  <desc id="desc">Merged contribution #4982. An optional local MCP adapter gives compatible apps ten read-only tools for a running LightRAG server.</desc>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".75"><stop stop-color="#1d2933"/><stop offset="1" stop-color="#2c4145"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2=".85"><stop stop-color="#84adae"/><stop offset=".54" stop-color="#465760"/><stop offset="1" stop-color="#84adae"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#80b9b8" stop-opacity=".30"/><stop offset="1" stop-color="#80b9b8" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x=".75" y=".75" width="398.5" height="146.5" rx="11"/></clipPath>
+    <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse"><path d="M3 3h1m8 6h.7" stroke="#c0c6bb" stroke-width=".7" opacity=".16"/></pattern>
+    <linearGradient id="screen" x2=".7" y2="1"><stop stop-color="#375255"/><stop offset="1" stop-color="#263b42"/></linearGradient>
+    <linearGradient id="plug" x2=".3" y2="1"><stop stop-color="#deca99"/><stop offset="1" stop-color="#c49973"/></linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="400" height="148" fill="url(#field)"/>
+    <rect width="400" height="148" fill="url(#grain)"/>
+    <ellipse cx="333" cy="73" rx="103" ry="93" fill="url(#halo)"/>
+    <!-- A plug connects an app to the knowledge graph. -->
+    <g transform="translate(245 30)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-4 88 44)">
+        <rect x="52" y="6" width="74" height="72" rx="9" fill="#20313a" stroke="#658387"/>
+        <rect x="49" y="3" width="74" height="72" rx="9" fill="url(#screen)" stroke="#9bbdb7" stroke-width="1.7"/>
+        <path d="M50 18h72" stroke="#698d8e"/>
+        <g fill="#adcec4"><circle cx="57" cy="11" r="1.6"/><circle cx="63" cy="11" r="1.6"/></g>
+        <g stroke="#add2c8" stroke-width="2.5"><path d="m65 49 18-16 23 12-15 16-26-12m18-16 8 28"/></g>
+        <g stroke="#dbefe1" fill="#77b2a6" stroke-width="1.4">
+          <circle cx="65" cy="49" r="4"/><circle cx="83" cy="33" r="4.7"/><circle cx="106" cy="45" r="4"/><circle cx="91" cy="61" r="4"/>
+        </g>
+      </g>
+      <g transform="rotate(-18 36 65)">
+        <path d="M0 82h8c8 0 6-14 16-14h4" stroke="#233039" stroke-width="7"/>
+        <path d="M0 81h8c8 0 6-14 16-14h4" stroke="#9cc7bf" stroke-width="3.7"/>
+        <path d="M49 60h10v14H49" fill="#bacac2" stroke="#dfede0" stroke-width="1.3"/>
+        <path d="M52 63.5h3m-3 6.8h3" stroke="#637778" stroke-width="1.7"/>
+        <path d="M30 55h18l3 3v18l-3 3H30l-5-4V60z" fill="url(#plug)" stroke="#f2dcaf" stroke-width="1.6"/>
+        <path d="M30 61v12m5-14v16" stroke="#a18066" stroke-width="1.3"/>
+      </g>
+    </g>
+    <text x="19" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="33" letter-spacing="-1" fill="#fff0d9">LightRAG</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <text x="20" y="88" font-size="16.5" fill="#e1dfd8">Local MCP adapter</text>
+      <text x="42" y="122" font-size="15" font-weight="500" fill="#a8e2d6">Merged #4982</text>
+    </g>
+    <g fill="#1d2933" stroke="#a8e2d6" stroke-width="1.6" transform="translate(20 107)" stroke-linecap="round">
+      <path d="M3 3v13M3 7c0 3 2 5 5 6l4 1"/><circle cx="3" cy="3" r="2"/><circle cx="3" cy="16" r="2"/><circle cx="13" cy="14" r="2"/>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="398.5" height="146.5" rx="11" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+</svg>
