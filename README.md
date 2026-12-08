@@ -25,6 +25,8 @@ For the baseline run in the demo, I’d keep **checkpoint 500**. Its validation 
 
 ### Open source contributions
 
+In [txtai](https://github.com/neuml/txtai/pull/1781), I changed MaxSim reranking to score up to 128 candidates at a time, so one long document only increases padding in its own batch. In a test with 2,048 synthetic candidates, the largest padded document tensor shrank from **128 MiB to 8 MiB**, with the same top five results and scores.
+
 I built LightRAG’s [async Python client and JSON CLI](https://github.com/HKUDS/LightRAG/pull/4899) so a script can upload a document, wait for indexing, and query it. I then used the same client to build a [local MCP adapter](https://github.com/HKUDS/LightRAG/pull/4982). From Claude Desktop, you can now ask a question, follow its references, and explore related entities. The adapter offers ten read-only tools by default, with an opt-in for adding text or uploading files.
 
 In LanceDB, I added per-worker and per-rank data-loading timings to help locate slow batches. My earlier patches let distributed training processes reuse a saved row order and check that a checkpoint matches the source table and read settings before resuming.
@@ -32,6 +34,10 @@ In LanceDB, I added per-worker and per-rank data-loading timings to help locate 
 My other contributions include preserving t-string escapes in Black, shrinking integer pairs in Hypothesis, and handling incomplete PNG color profiles in Pillow. In GPT Researcher, I fixed streamed Markdown tables and added a 10 MiB limit to scraper responses.
 
 <p align="center">
+  <a href="https://github.com/neuml/txtai/pull/1781"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-txtai.svg" width="400">
+    <img src="./assets/contribution-txtai.svg" width="32.5%" alt="txtai merged pull request 1781. Score multi-vector candidates in batches to reduce padding while preserving the final ranking.">
+  </picture></a>
   <a href="https://github.com/HKUDS/LightRAG/pull/4982"><picture>
     <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-lightrag-mcp.svg" width="400">
     <img src="./assets/contribution-lightrag-mcp.svg" width="32.5%" alt="LightRAG merged pull request 4982. Query a running server and explore its knowledge graph from an MCP host. Ten read-only tools are available by default.">
