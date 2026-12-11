@@ -25,6 +25,8 @@ For the baseline run in the demo, I’d keep **checkpoint 500**. Its validation 
 
 ### Open source contributions
 
+I built a Unicode obfuscation scorer for Microsoft’s PyRIT. It flags invisible text, misleading changes in reading order, and lookalike letters from different scripts. It explains each score and previews any hidden text it decodes. [Merged PR #4717](https://github.com/microsoft/PyRIT/pull/4717)
+
 In Isaac Lab, I extended quaternion SLERP to interpolate batches of rotations with a separate weight for each pair. Motion resampling now uses the shared function with normalized root quaternions when converting between frame rates. I also fixed a shortcut that skipped the starting orientation for small rotations and updated NPZ frame-rate loading for NumPy 2. [Merged PR #9414](https://github.com/isaac-sim/IsaacLab/pull/9414)
 
 In timm, I added support for loading pretrained EfficientFormerV2 checkpoints at new fixed input sizes, including rectangular inputs like 256 × 320. The loader resamples the attention bias tables for the new grid. In CPU tests at 224 × 224, all four official model variants matched the original outputs bit for bit. [Merged PR #2922](https://github.com/huggingface/pytorch-image-models/pull/2922)
@@ -38,6 +40,10 @@ In LanceDB, I added per-worker and per-rank data-loading timings to help locate 
 My other contributions include preserving t-string escapes in Black, shrinking integer pairs in Hypothesis, and handling incomplete PNG color profiles in Pillow. In GPT Researcher, I fixed streamed Markdown tables and added a 10 MiB limit to scraper responses.
 
 <p align="center">
+  <a href="https://github.com/microsoft/PyRIT/pull/4717"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-pyrit.svg" width="400">
+    <img src="./assets/contribution-pyrit.svg" width="32.5%" alt="PyRIT merged pull request 4717. Score Unicode obfuscation and preview decoded hidden text.">
+  </picture></a>
   <a href="https://github.com/isaac-sim/IsaacLab/pull/9414"><picture>
     <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/LowmistLMT/LowmistLMT/main/assets/contribution-isaaclab.svg" width="400">
     <img src="./assets/contribution-isaaclab.svg" width="32.5%" alt="Isaac Lab merged pull request 9414. Interpolate quaternion pairs in batches and fix rotation errors when resampling motion.">
